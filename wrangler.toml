@@ -1,0 +1,16 @@
+# Used once wrangler is logged in. The current demo was uploaded through the
+# Cloudflare API with the same bundle (tools/bundle.mjs -> release/worker.js).
+name = "safeplate"
+main = "worker/src/index.ts"
+compatibility_date = "2026-11-20"
+account_id = "87bc74c00afb81de01b3ac8af0480115"
+
+[vars]
+PI_MODE = "mock"     # switch to "live" after `wrangler secret put PI_API_KEY`
+PI_SANDBOX = "1"     # Pi.init({ sandbox: true }) for Testnet development
+
+[[d1_databases]]
+binding = "DB"
+database_name = "safeplate"
+database_id = "8659ec84-683b-4e49-b12e-cbedc7214496"
+migrations_dir = "migrations"

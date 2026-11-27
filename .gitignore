@@ -1,0 +1,8 @@
+node_modules/
+release/
+.wrangler/
+*.env
+.env*
+media/raw/
+media/work/
+worker/src/assets.gen.ts
