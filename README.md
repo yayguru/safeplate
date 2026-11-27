@@ -13,7 +13,7 @@ Scan the QR on a restaurant table. Every dish tells you, in your language, wheth
 
 ## Why this app
 
-About 1 in 10 adults has a food allergy, and eating out is where most accidental reactions happen. The usual fixes (asking the waiter, a laminated allergen chart in one language) break down in busy places and for travellers. Pi has a global user base that travels and eats out, and Pi needs places where people *spend* Pi on everyday things.
+Food allergies are common (US surveys put it at roughly 1 in 10 adults), and restaurant meals are a well-known source of accidental reactions. The usual fixes (asking the waiter, a laminated allergen chart in one language) break down in busy places and for travellers. Pi has a global user base that travels and eats out, and Pi needs places where people *spend* Pi on everyday things.
 
 SafePlate gives both sides a reason to come back:
 
@@ -43,7 +43,7 @@ SafePlate gives both sides a reason to come back:
 | Limit data collection | Done. Pi UID, username, allergy choices, orders. No email or phone |
 | Domain must not start with "pi" / trademark | `safeplate…`. Venue slugs starting with `pi-` are rewritten. Own colours, own logo |
 | Privacy policy | [/privacy](https://safeplate.merjkerm.workers.dev/privacy) |
-| Developer KYC | Done by the team lead in Pi |
+| Developer KYC | To do by the team lead in the Pi app before listing |
 | PiNet subdomain | Set in the Developer Portal once the app is listed |
 
 ## Architecture

@@ -6,3 +6,4 @@ release/
 media/raw/
 media/work/
 worker/src/assets.gen.ts
+media/
