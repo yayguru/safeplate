@@ -1,0 +1,16 @@
+{
+ "hook": {"layout": "hook"},
+ "what": {"kicker": "What it is", "title": "A safe menu at every table", "points": ["Allergy verdict on every dish", "One shared basket per table", "Everyone pays their part in Pi"]},
+ "passport": {"kicker": "1 · Allergy passport", "title": "Set it once. It follows you.", "points": ["14 EU allergens + diets", "Saved to your Pi account", "Works at every SafePlate venue"]},
+ "menu": {"kicker": "2 · Scan the table QR", "title": "Safe, may contain, contains", "points": ["A verdict for you on every dish", "Allergens and traces listed", "One tap hides what could hurt you"]},
+ "lang": {"kicker": "3 · Your language", "title": "Warnings travel with you", "points": ["English, Español, Tiếng Việt, 中文, 한국어", "Dish names and allergens translated"]},
+ "signin": {"kicker": "4 · Pi sign-in", "title": "The only login is Pi", "points": ["Pi.authenticate(username, payments)", "Token verified server-side: GET /v2/me", "No email, no password"]},
+ "table": {"kicker": "5 · Order as a table", "title": "One basket, rounds to the kitchen", "points": ["Friends scan the same QR", "See who added what", "Send the round when ready"]},
+ "kitchen": {"layout": "desktop", "kicker": "6 · Kitchen screen", "title": "Allergy alert, no names", "points": ["Allergens for the round, never the guest", "Clashing dishes flagged: CHECK milk", "New → Cooking → Ready → Served"]},
+ "pay": {"kicker": "7 · Split the bill", "title": "Your items, equal split, or all", "points": ["Server computes the amount", "Preset tips: 0 / 5 / 10 / 15%", "Integer milli-Pi maths, no rounding drift"]},
+ "wallet": {"kicker": "8 · Pi payment (U2A)", "title": "Approve → sign → complete", "points": ["onReadyForServerApproval → /approve", "onReadyForServerCompletion → /complete + txid", "Demo wallet simulated · real Pi wallet in Pi Browser"]},
+ "closed": {"kicker": "9 · Settled", "title": "Last share closes the bill", "points": ["Double payment blocked at approval", "Incomplete payments recovered at sign-in"]},
+ "owner": {"kicker": "For venues", "title": "Menu, QR codes, kitchen", "points": ["Dishes with allergens and traces", "Printable QR for every table", "Pi lands in the venue's wallet"]},
+ "why": {"layout": "why"},
+ "end": {"layout": "end"}
+}

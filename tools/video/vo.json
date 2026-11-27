@@ -1,0 +1,16 @@
+[
+ {"id":"hook","say":"You have a peanut allergy. You're abroad, the menu is in a language you can't read... and the waiter is slammed. <break time=\"0.6s\" /> Meet SafePlate."},
+ {"id":"what","say":"SafePlate turns any restaurant table into a menu that's safe for you... and lets everyone at the table pay their part in Pi."},
+ {"id":"passport","say":"It starts with your allergy passport. Tick what you must avoid. Peanuts. Milk. <break time=\"0.4s\" /> It's saved to your Pi account, so it follows you to every SafePlate venue."},
+ {"id":"menu","say":"Now scan the table QR. Every dish gets a verdict, just for you. Safe... may contain... or contains. <break time=\"0.3s\" /> One tap hides everything that could hurt you."},
+ {"id":"lang","say":"Travelling? Switch the language. Vietnamese, Chinese, Korean, Spanish. The warnings come with you."},
+ {"id":"signin","say":"To order, you sign in with Pi. That's the only login. No email, no password."},
+ {"id":"table","say":"Your friends scan the same code. Everyone adds to one table basket... then sends the round to the kitchen."},
+ {"id":"kitchen","say":"The round lands on the kitchen screen with a red allergy alert. It names the allergens, never the guest. <break time=\"0.3s\" /> And a clash gets flagged: check the milk on that pizza."},
+ {"id":"pay","say":"Time to pay. Your items, an equal split, or the whole bill. Add a tip if you like. <break time=\"0.3s\" /> The server works out the amount, not the phone."},
+ {"id":"wallet","say":"Then the Pi payment. Our server checks it with Pi and approves it, you confirm in the wallet, and the server completes it with the transaction ID. In this demo the wallet is simulated. In the Pi Browser, it's the real Pi wallet."},
+ {"id":"closed","say":"When the last share lands, the bill closes itself. No calculator. No awkward maths."},
+ {"id":"owner","say":"For venues, it's free to start. Add dishes with the fourteen EU allergens, print a QR code for every table, and run the kitchen screen. Payments go straight to the venue's Pi wallet."},
+ {"id":"why","say":"Pi has tens of millions of engaged Pioneers, and they need everyday places to spend Pi. SafePlate gives them a reason to eat out... and to come back."},
+ {"id":"end","say":"SafePlate. <break time=\"0.3s\" /> Eat safely. Pay together, in Pi."}
+]
